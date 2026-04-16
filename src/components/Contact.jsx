@@ -1,24 +1,26 @@
+import { motion } from "framer-motion";
+
 export default function Contact() {
   return (
-    <section id="contact" className="py-20">
-
+    <motion.section
+      id="contact"
+      initial={{ opacity: 0, y: 40 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      className="py-20"
+    >
       <h2 className="text-3xl font-bold mb-6">Contact</h2>
 
-      <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-
-        <p className="text-gray-300 mb-4">
-          Let’s work together — feel free to reach out.
+      <div className="bg-slate-900 border border-slate-800 rounded-xl p-6 hover:border-cyan-500 transition">
+        <p className="text-gray-300 mb-3">
+          Let’s build something amazing together.
         </p>
 
-        <a
-          href="mailto:youremail@example.com"
-          className="text-cyan-400 hover:underline"
-        >
-          youremail@example.com
+        <a href="mailto:you@example.com" className="text-cyan-400 hover:underline">
+          you@example.com
         </a>
-
       </div>
 
-    </section>
+    </motion.section>
   );
 }

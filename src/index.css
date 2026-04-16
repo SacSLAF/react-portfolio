@@ -3,5 +3,9 @@
 @tailwind utilities;
 
 body {
-  @apply bg-slate-950 text-white;
+  @apply bg-slate-950 text-white overflow-x-hidden;
+}
+
+body {
+  overflow-x: hidden;
 }
